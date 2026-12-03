@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.iitrack.ui.ItemController" styleClass="root">
+  <top><fx:include source="navbar.fxml"/></top>
+  <center>
+    <ScrollPane fitToWidth="true" styleClass="page-scroll">
+      <VBox spacing="16">
+        <padding><Insets top="24" right="60" bottom="30" left="60"/></padding>
+        <HBox><Button text="← Back" styleClass="btn-secondary" onAction="#onBack"/></HBox>
+        <HBox spacing="26" alignment="TOP_LEFT">
+          <StackPane fx:id="photoPanel" styleClass="photo-panel" prefWidth="480" minWidth="480" maxWidth="480"
+                     prefHeight="380" minHeight="380" maxHeight="380" alignment="CENTER"/>
+          <VBox styleClass="card" spacing="10" HBox.hgrow="ALWAYS" maxWidth="560">
+            <padding><Insets top="20" right="22" bottom="22" left="22"/></padding>
+            <HBox><Label fx:id="typeTag"/></HBox>
+            <Label fx:id="titleLabel" styleClass="h1" wrapText="true"/>
+            <Label fx:id="descLabel" styleClass="small-text" wrapText="true"/>
+            <GridPane hgap="24" vgap="12">
+              <columnConstraints>
+                <ColumnConstraints hgrow="ALWAYS" percentWidth="50"/>
+                <ColumnConstraints hgrow="ALWAYS" percentWidth="50"/>
+              </columnConstraints>
+              <padding><Insets top="8" right="0" bottom="0" left="0"/></padding>
+              <VBox styleClass="detail-cell" GridPane.columnIndex="0" GridPane.rowIndex="0"><Label text="Category" styleClass="detail-key"/><Label fx:id="categoryVal" styleClass="detail-val"/></VBox>
+              <VBox styleClass="detail-cell" GridPane.columnIndex="1" GridPane.rowIndex="0"><Label text="Status" styleClass="detail-key"/><Label fx:id="statusVal" styleClass="detail-val"/></VBox>
+              <VBox styleClass="detail-cell" GridPane.columnIndex="0" GridPane.rowIndex="1"><Label text="Location" styleClass="detail-key"/><Label fx:id="locationVal" styleClass="detail-val" wrapText="true"/></VBox>
+              <VBox styleClass="detail-cell" GridPane.columnIndex="1" GridPane.rowIndex="1"><Label text="Date" styleClass="detail-key"/><Label fx:id="dateVal" styleClass="detail-val"/></VBox>
+              <VBox styleClass="detail-cell" GridPane.columnIndex="0" GridPane.rowIndex="2"><Label text="Reported by" styleClass="detail-key"/><Label fx:id="reporterVal" styleClass="detail-val"/></VBox>
+              <VBox styleClass="detail-cell" GridPane.columnIndex="1" GridPane.rowIndex="2"><Label text="Now kept" styleClass="detail-key"/><Label fx:id="keptVal" styleClass="detail-val"/></VBox>
+            </GridPane>
+            <Label fx:id="claimBox" styleClass="claim-box" maxWidth="Infinity"/>
+            <FlowPane fx:id="actions" hgap="10" vgap="10"/>
+          </VBox>
+        </HBox>
+      </VBox>
+    </ScrollPane>
+  </center>
+</BorderPane>

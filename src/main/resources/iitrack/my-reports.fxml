@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.iitrack.ui.MyReportsController" styleClass="root">
+  <top><fx:include source="navbar.fxml"/></top>
+  <center>
+    <VBox spacing="16">
+      <padding><Insets top="24" right="60" bottom="24" left="60"/></padding>
+      <fx:define><ToggleGroup fx:id="filterGroup"/></fx:define>
+      <HBox alignment="BOTTOM_LEFT">
+        <VBox>
+          <Label text="YOUR CORNER OF THE BOARD" styleClass="field-label"/>
+          <Label text="My reports" styleClass="h1"/>
+        </VBox>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="New report" styleClass="btn-primary" onAction="#onNew"/>
+      </HBox>
+      <HBox spacing="8">
+        <ToggleButton text="All" toggleGroup="$filterGroup" selected="true" styleClass="toggle-filter"><userData><String fx:value="all"/></userData></ToggleButton>
+        <ToggleButton text="Lost" toggleGroup="$filterGroup" styleClass="toggle-filter"><userData><String fx:value="lost"/></userData></ToggleButton>
+        <ToggleButton text="Found" toggleGroup="$filterGroup" styleClass="toggle-filter"><userData><String fx:value="found"/></userData></ToggleButton>
+        <ToggleButton text="Returned" toggleGroup="$filterGroup" styleClass="toggle-filter"><userData><String fx:value="returned"/></userData></ToggleButton>
+      </HBox>
+      <Label fx:id="emptyLabel" text="Nothing here… yet." styleClass="empty-box" prefWidth="260" prefHeight="110" alignment="CENTER"/>
+      <ScrollPane fitToWidth="true" styleClass="page-scroll" VBox.vgrow="ALWAYS">
+        <FlowPane fx:id="cards" hgap="22" vgap="22">
+          <padding><Insets top="4" right="10" bottom="20" left="4"/></padding>
+        </FlowPane>
+      </ScrollPane>
+    </VBox>
+  </center>
+</BorderPane>

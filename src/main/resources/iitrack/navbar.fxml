@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<HBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.iitrack.ui.NavbarController" styleClass="navbar" alignment="CENTER_LEFT" spacing="6">
+  <padding><Insets top="14" right="40" bottom="14" left="40"/></padding>
+  <Label text="IITrack." styleClass="nav-brand"/>
+  <Region HBox.hgrow="ALWAYS"/>
+  <HBox fx:id="links" spacing="6" alignment="CENTER">
+    <Button text="Home" styleClass="nav-link" onAction="#go"><userData><String fx:value="home"/></userData></Button>
+    <Button text="Search" styleClass="nav-link" onAction="#go"><userData><String fx:value="search"/></userData></Button>
+    <Button text="Chat" styleClass="nav-link" onAction="#go"><userData><String fx:value="chat"/></userData></Button>
+    <Button text="My Reports" styleClass="nav-link" onAction="#go"><userData><String fx:value="my-reports"/></userData></Button>
+    <Button text="Profile" styleClass="nav-link" onAction="#go"><userData><String fx:value="profile"/></userData></Button>
+  </HBox>
+  <Button text="Sign Out" styleClass="nav-link" onAction="#onSignOut"/>
+</HBox>

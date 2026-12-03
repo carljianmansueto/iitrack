@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import com.iitrack.ui.PasswordInput?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.iitrack.ui.SignInController" styleClass="root">
+  <VBox alignment="CENTER" spacing="6" maxWidth="360" maxHeight="-Infinity">
+    <Label text="IITrack." styleClass="brand"/>
+    <Label text="Lost it? Track it. Found it? Return it." styleClass="small-text"/>
+    <VBox styleClass="card" spacing="8" maxWidth="340">
+      <padding><Insets top="22" right="22" bottom="22" left="22"/></padding>
+      <Label text="WELCOME BACK" styleClass="tag-lost"/>
+      <Label text="Follow the clue" styleClass="h1" wrapText="true"/>
+      <Label text="Your campus board missed you." styleClass="small-text"/>
+      <Label text="CAMPUS EMAIL" styleClass="field-label"/>
+      <TextField fx:id="emailField"/>
+      <Label text="PASSWORD" styleClass="field-label"/>
+      <PasswordInput fx:id="passwordField" onAction="#onSignIn"/>
+      <Label fx:id="errorLabel" styleClass="error-text" wrapText="true"/>
+      <Button text="Follow the Clue" styleClass="btn-primary" onAction="#onSignIn"/>
+    </VBox>
+    <HBox alignment="CENTER" spacing="4">
+      <Label text="New user?" styleClass="small-text"/>
+      <Hyperlink text="Create an Account" onAction="#onCreateAccount" styleClass="link-text"/>
+    </HBox>
+  </VBox>
+</StackPane>

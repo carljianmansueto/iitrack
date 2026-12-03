@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import com.iitrack.ui.PasswordInput?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.iitrack.ui.ProfileController" styleClass="root">
+  <top><fx:include source="navbar.fxml"/></top>
+  <center>
+    <VBox spacing="16">
+      <padding><Insets top="24" right="60" bottom="24" left="60"/></padding>
+      <Label text="Your campus ID card" styleClass="h1"/>
+      <HBox spacing="26" alignment="TOP_LEFT">
+        <VBox styleClass="card" alignment="TOP_CENTER" spacing="8" prefWidth="230" minWidth="230">
+          <padding><Insets top="24" right="14" bottom="24" left="14"/></padding>
+          <Label fx:id="avatar" styleClass="avatar" alignment="CENTER"/>
+          <Label fx:id="nameLabel" styleClass="card-title" wrapText="true" textAlignment="CENTER"/>
+          <Label fx:id="emailLabel" styleClass="small-text" wrapText="true" textAlignment="CENTER"/>
+          <Label fx:id="joinedLabel" styleClass="hint-text"/>
+        </VBox>
+        <VBox spacing="22" HBox.hgrow="ALWAYS">
+          <VBox styleClass="card" spacing="6">
+            <padding><Insets top="20" right="22" bottom="20" left="22"/></padding>
+            <Label text="Edit profile" styleClass="card-title"/>
+            <Label text="DISPLAY NAME" styleClass="field-label"/>
+            <TextField fx:id="nameField"/>
+            <Label text="NEW PASSWORD (OPTIONAL)" styleClass="field-label"/>
+            <PasswordInput fx:id="passwordField" promptText="8+ characters, a letter and number"/>
+            <HBox spacing="10">
+              <padding><Insets top="8" right="0" bottom="0" left="0"/></padding>
+              <Button text="Save changes" styleClass="btn-primary" onAction="#onSave"/>
+              <Button text="Reset demo data" styleClass="btn-secondary" onAction="#onReset"/>
+              <Button text="Delete my account" styleClass="btn-danger" onAction="#onDelete"/>
+            </HBox>
+            <Label fx:id="msgLabel" styleClass="error-text"/>
+          </VBox>
+          <HBox styleClass="stat-strip" alignment="CENTER">
+            <VBox alignment="CENTER" HBox.hgrow="ALWAYS"><Label fx:id="reportsLabel" styleClass="stat-num"/><Label text="reports" styleClass="stat-text"/></VBox>
+            <VBox alignment="CENTER" HBox.hgrow="ALWAYS"><Label fx:id="returnedLabel" styleClass="stat-num"/><Label text="returned" styleClass="stat-text"/></VBox>
+            <VBox alignment="CENTER" HBox.hgrow="ALWAYS"><Label fx:id="claimsLabel" styleClass="stat-num"/><Label text="claims" styleClass="stat-text"/></VBox>
+          </HBox>
+        </VBox>
+      </HBox>
+    </VBox>
+  </center>
+</BorderPane>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.iitrack.ui.LandingController" fitToWidth="true" styleClass="page-scroll">
+  <VBox styleClass="root">
+    <HBox styleClass="landing-header" alignment="CENTER_LEFT">
+      <padding><Insets top="16" right="80" bottom="16" left="80"/></padding>
+      <Label text="IITrack." styleClass="brand-small"/>
+    </HBox>
+
+    <HBox spacing="40" alignment="CENTER_LEFT">
+      <padding><Insets top="70" right="80" bottom="70" left="80"/></padding>
+      <VBox spacing="8" HBox.hgrow="ALWAYS">
+        <Label text="MADE FOR THE MSU-IIT COMMUNITY" styleClass="field-label"/>
+        <Label text="Lost it?" styleClass="hero-big"/>
+        <Label text="Track it." styleClass="hero-big-coral"/>
+        <Region styleClass="underline-bar" prefHeight="6" minHeight="6" maxWidth="240"/>
+        <Label text="One campus board for lost and found items. Post what went missing, spot a match, and help it find its way home."
+               wrapText="true" maxWidth="420" styleClass="small-text"/>
+        <HBox spacing="12">
+          <padding><Insets top="10" right="0" bottom="0" left="0"/></padding>
+          <Button text="Create an account →" styleClass="btn-dark" onAction="#onCreate"/>
+          <Button text="I already have an account" styleClass="btn-secondary" onAction="#onSignIn"/>
+        </HBox>
+        <Label text="Only MSU-IIT campus email accounts can join." styleClass="hint-text"/>
+      </VBox>
+
+      <StackPane styleClass="board" prefWidth="420" minWidth="420" prefHeight="320" minHeight="320">
+        <VBox styleClass="note" rotate="-4" maxWidth="190" maxHeight="100" spacing="4" translateX="-70" translateY="-50">
+          <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+          <Label text="LOST" styleClass="tag-lost"/>
+          <Label text="Student ID" styleClass="card-title"/>
+          <Label text="Last seen near the library" styleClass="small-text"/>
+        </VBox>
+        <VBox styleClass="note-yellow" rotate="5" maxWidth="190" maxHeight="100" spacing="4" translateX="60" translateY="60">
+          <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+          <Label text="FOUND" styleClass="tag-found"/>
+          <Label text="Room keys" styleClass="card-title"/>
+          <Label text="Found outside the CED building" styleClass="small-text"/>
+        </VBox>
+      </StackPane>
+    </HBox>
+
+    <VBox styleClass="maroon-section" alignment="CENTER" spacing="10">
+      <padding><Insets top="50" right="80" bottom="50" left="80"/></padding>
+      <Label text="SIMPLE BY DESIGN" styleClass="yellow-label"/>
+      <Label text="From missing to reunited." styleClass="cream-title"/>
+      <HBox spacing="24" alignment="CENTER">
+        <padding><Insets top="20" right="0" bottom="0" left="0"/></padding>
+        <VBox styleClass="step-card" spacing="6" prefWidth="260">
+          <Label text="01" styleClass="step-num"/>
+          <Label text="Post the details" styleClass="card-title"/>
+          <Label text="Describe the item, location, and date to put the word out across campus." styleClass="small-text" wrapText="true"/>
+        </VBox>
+        <VBox styleClass="step-card" spacing="6" prefWidth="260">
+          <Label text="02" styleClass="step-num"/>
+          <Label text="Find a match" styleClass="card-title"/>
+          <Label text="Search active reports and message the right person without sharing private details." styleClass="small-text" wrapText="true"/>
+        </VBox>
+        <VBox styleClass="step-card" spacing="6" prefWidth="260">
+          <Label text="03" styleClass="step-num"/>
+          <Label text="Return it safely" styleClass="card-title"/>
+          <Label text="Confirm ownership, arrange a campus handoff, and close the report." styleClass="small-text" wrapText="true"/>
+        </VBox>
+      </HBox>
+    </VBox>
+
+    <HBox styleClass="footer" alignment="CENTER_LEFT">
+      <padding><Insets top="18" right="80" bottom="18" left="80"/></padding>
+      <Label text="IITrack." styleClass="nav-brand"/>
+      <Region HBox.hgrow="ALWAYS"/>
+      <Label text="Lost it? Track it. Found it? Return it." styleClass="footer-text"/>
+    </HBox>
+  </VBox>
+</ScrollPane>

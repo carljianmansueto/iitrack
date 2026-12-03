@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.iitrack.ui.SearchController" styleClass="root">
+  <top><fx:include source="navbar.fxml"/></top>
+  <center>
+    <VBox spacing="16">
+      <padding><Insets top="24" right="60" bottom="24" left="60"/></padding>
+      <HBox alignment="BOTTOM_LEFT">
+        <VBox>
+          <Label text="FOLLOW THE CLUES" styleClass="field-label"/>
+          <Label text="Search the board" styleClass="h1"/>
+        </VBox>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Clear all filters" styleClass="btn-secondary" onAction="#onClear"/>
+      </HBox>
+      <HBox spacing="24" VBox.vgrow="ALWAYS">
+        <ScrollPane fitToWidth="true" prefWidth="230" minWidth="230" maxWidth="230" styleClass="page-scroll">
+          <VBox styleClass="card" spacing="6">
+            <padding><Insets top="14" right="14" bottom="14" left="14"/></padding>
+            <Label text="KEYWORD" styleClass="field-label"/>
+            <TextField fx:id="keywordField" promptText="Name, place, category…"/>
+            <Label text="TYPE" styleClass="field-label"/>
+            <ComboBox fx:id="typeBox" maxWidth="Infinity"/>
+            <Label text="CATEGORY" styleClass="field-label"/>
+            <ComboBox fx:id="categoryBox" maxWidth="Infinity"/>
+            <Label text="LOCATION" styleClass="field-label"/>
+            <ComboBox fx:id="locationBox" maxWidth="Infinity"/>
+            <Label text="STATUS" styleClass="field-label"/>
+            <ComboBox fx:id="statusBox" maxWidth="Infinity"/>
+            <Label text="FROM" styleClass="field-label"/>
+            <DatePicker fx:id="fromDate" maxWidth="Infinity"/>
+            <Label text="TO" styleClass="field-label"/>
+            <DatePicker fx:id="toDate" maxWidth="Infinity"/>
+            <Label text="SORT" styleClass="field-label"/>
+            <ComboBox fx:id="sortBox" maxWidth="Infinity"/>
+            <CheckBox fx:id="bubbleBox" text="Developer mode: use Bubble Sort" styleClass="hint-text" wrapText="true"/>
+          </VBox>
+        </ScrollPane>
+        <VBox spacing="12" HBox.hgrow="ALWAYS">
+          <Label fx:id="resultsLabel" styleClass="h1"/>
+          <ScrollPane fitToWidth="true" styleClass="page-scroll" VBox.vgrow="ALWAYS">
+            <FlowPane fx:id="results" hgap="22" vgap="22">
+              <padding><Insets top="4" right="10" bottom="20" left="4"/></padding>
+            </FlowPane>
+          </ScrollPane>
+        </VBox>
+      </HBox>
+    </VBox>
+  </center>
+</BorderPane>

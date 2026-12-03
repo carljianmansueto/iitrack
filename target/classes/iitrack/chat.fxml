@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.iitrack.ui.ChatController" styleClass="root">
+  <top><fx:include source="navbar.fxml"/></top>
+  <center>
+    <VBox spacing="14">
+      <padding><Insets top="24" right="60" bottom="24" left="60"/></padding>
+      <Label text="Campus messages" styleClass="h1"/>
+      <HBox styleClass="card" VBox.vgrow="ALWAYS">
+        <VBox fx:id="conversationList" spacing="6" prefWidth="230" minWidth="230" styleClass="conv-list">
+          <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+        </VBox>
+        <VBox HBox.hgrow="ALWAYS">
+          <Label text="Safety first: Meet in a public campus spot and bring your school ID." styleClass="safety-banner" maxWidth="Infinity"/>
+          <Label fx:id="headerLabel" styleClass="chat-header" maxWidth="Infinity"/>
+          <ScrollPane fx:id="messageScroll" fitToWidth="true" styleClass="chat-scroll" VBox.vgrow="ALWAYS">
+            <VBox fx:id="messagesBox" spacing="8">
+              <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+            </VBox>
+          </ScrollPane>
+          <VBox fx:id="composer" spacing="8">
+            <padding><Insets top="10" right="12" bottom="12" left="12"/></padding>
+            <HBox spacing="8">
+              <Button text="Is this still available?" styleClass="chip" onAction="#onChip"/>
+              <Button text="I think this is mine!" styleClass="chip" onAction="#onChip"/>
+              <Button text="Where can we meet?" styleClass="chip" onAction="#onChip"/>
+            </HBox>
+            <HBox spacing="8">
+              <TextField fx:id="inputField" promptText="Type a message…" HBox.hgrow="ALWAYS" onAction="#onSend"/>
+              <Button text="Send" styleClass="btn-primary" onAction="#onSend"/>
+            </HBox>
+          </VBox>
+        </VBox>
+      </HBox>
+    </VBox>
+  </center>
+</BorderPane>

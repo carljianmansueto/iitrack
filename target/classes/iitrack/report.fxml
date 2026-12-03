@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.iitrack.ui.ReportController" styleClass="root">
+  <top><fx:include source="navbar.fxml"/></top>
+  <center>
+    <ScrollPane fitToWidth="true" styleClass="page-scroll">
+      <VBox alignment="TOP_CENTER">
+        <padding><Insets top="36" right="40" bottom="40" left="40"/></padding>
+        <VBox styleClass="card" spacing="8" maxWidth="620" prefWidth="620">
+          <padding><Insets top="26" right="32" bottom="30" left="32"/></padding>
+
+          <HBox><Label fx:id="tagLabel" styleClass="tag-lost" rotate="-2"/></HBox>
+          <Label fx:id="titleLabel" styleClass="form-title" wrapText="true"/>
+          <Label text="Share the details you remember. Tiny clues count!" styleClass="small-text"/>
+
+          <GridPane hgap="20" vgap="12">
+            <columnConstraints>
+              <ColumnConstraints hgrow="ALWAYS" percentWidth="50"/>
+              <ColumnConstraints hgrow="ALWAYS" percentWidth="50"/>
+            </columnConstraints>
+            <padding><Insets top="10" right="0" bottom="0" left="0"/></padding>
+
+            <VBox spacing="4" GridPane.columnIndex="0" GridPane.rowIndex="0">
+              <Label text="ITEM NAME" styleClass="field-label"/>
+              <TextField fx:id="nameField"/>
+            </VBox>
+            <VBox spacing="4" GridPane.columnIndex="1" GridPane.rowIndex="0">
+              <Label text="CATEGORY" styleClass="field-label"/>
+              <ComboBox fx:id="categoryBox" promptText="Choose one" maxWidth="Infinity"/>
+            </VBox>
+
+            <VBox spacing="4" GridPane.columnIndex="0" GridPane.rowIndex="1" GridPane.columnSpan="2">
+              <Label text="WHAT SHOULD PEOPLE KNOW?" styleClass="field-label"/>
+              <TextArea fx:id="detailsArea" prefRowCount="5" wrapText="true"/>
+            </VBox>
+
+            <VBox spacing="4" GridPane.columnIndex="0" GridPane.rowIndex="2">
+              <Label text="CAMPUS LOCATION" styleClass="field-label"/>
+              <ComboBox fx:id="locationBox" promptText="Pick a landmark" maxWidth="Infinity"/>
+            </VBox>
+            <VBox spacing="4" GridPane.columnIndex="1" GridPane.rowIndex="2">
+              <Label text="DATE" styleClass="field-label"/>
+              <DatePicker fx:id="dateBox" maxWidth="Infinity"/>
+            </VBox>
+
+            <VBox spacing="4" GridPane.columnIndex="0" GridPane.rowIndex="3" GridPane.columnSpan="2">
+              <Label text="WHERE IS IT NOW?" styleClass="field-label"/>
+              <TextField fx:id="keptField" promptText="e.g. Security Office"/>
+            </VBox>
+
+            <VBox spacing="4" GridPane.columnIndex="0" GridPane.rowIndex="4">
+              <Label text="PHOTO (OPTIONAL)" styleClass="field-label"/>
+              <HBox spacing="10" alignment="CENTER_LEFT">
+                <Button text="Choose photo…" styleClass="btn-secondary" onAction="#onChoosePhoto"/>
+                <Label fx:id="photoName" text="No photo" styleClass="photo-name"/>
+              </HBox>
+            </VBox>
+            <VBox spacing="4" GridPane.columnIndex="1" GridPane.rowIndex="4">
+              <Label text="CONTACT PREFERENCE" styleClass="field-label"/>
+              <ComboBox fx:id="contactBox" maxWidth="Infinity"/>
+            </VBox>
+          </GridPane>
+
+          <Label fx:id="errorLabel" styleClass="error-text" wrapText="true"/>
+          <HBox spacing="12">
+            <Button text="Pin This Report" styleClass="btn-primary" onAction="#onSave"/>
+            <Button text="Cancel" styleClass="btn-secondary" onAction="#onCancel"/>
+          </HBox>
+        </VBox>
+      </VBox>
+    </ScrollPane>
+  </center>
+</BorderPane>

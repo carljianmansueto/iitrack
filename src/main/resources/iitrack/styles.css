@@ -1,0 +1,135 @@
+/* ===== IITrack theme — edit colors here ===== */
+.root {
+    -maroon: #5a1530;
+    -maroon-dark: #340d1c;
+    -cream: #fff1d0;
+    -paper: #fffaf0;
+    -coral: #ef5b45;
+    -yellow: #f0bd40;
+    -ink: #2a1a1a;
+    -fx-background-color: -cream;
+    -fx-font-family: "Segoe UI", "Arial";
+    -fx-font-size: 14px;
+    -fx-text-fill: -ink;
+}
+
+/* Default text color for every label (classes below override it where needed) */
+.label { -fx-text-fill: -ink; }
+
+/* Typography */
+.brand       { -fx-font-family: "Arial Black"; -fx-font-size: 36px; -fx-text-fill: -maroon; }
+.nav-brand   { -fx-font-family: "Arial Black"; -fx-font-size: 22px; -fx-text-fill: white; }
+.h1          { -fx-font-family: "Arial Black"; -fx-font-size: 28px; -fx-text-fill: -ink; }
+.hero-title  { -fx-font-family: "Arial Black"; -fx-font-size: 42px; -fx-text-fill: -ink; }
+.field-label { -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: -ink; }
+.small-text  { -fx-font-size: 14px; -fx-text-fill: -ink; }
+.hint-text   { -fx-font-size: 12px; -fx-text-fill: #555; }
+.error-text  { -fx-font-size: 12px; -fx-text-fill: -maroon; }
+.link-text   { -fx-font-size: 13px; -fx-text-fill: -ink; -fx-underline: true; -fx-border-color: transparent; }
+.footer-text { -fx-font-size: 12px; -fx-text-fill: white; }
+
+/* Paper card with the hard offset shadow */
+.card {
+    -fx-background-color: -paper;
+    -fx-border-color: -maroon;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, #5a1530, 0, 0, 6, 6);
+}
+.hero {
+    -fx-background-color: -yellow;
+    -fx-border-color: -ink;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, #5a1530, 0, 0, 6, 6);
+}
+.card-photo  { -fx-background-color: #ead9ae; -fx-border-color: -ink; -fx-border-width: 2; }
+.card-title  { -fx-font-weight: bold; -fx-font-size: 16px; }
+
+/* Inputs */
+.text-field, .password-field, .combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 0;
+    -fx-border-color: -ink;
+    -fx-border-width: 2;
+    -fx-border-radius: 0;
+    -fx-padding: 6 8 6 8;
+}
+.combo-box .list-cell { -fx-background-color: transparent; }
+
+/* Buttons */
+.button { -fx-background-radius: 0; -fx-border-radius: 0; -fx-cursor: hand; -fx-font-weight: bold; }
+.btn-primary   { -fx-background-color: -coral; -fx-text-fill: white; -fx-border-color: -ink; -fx-border-width: 2; -fx-effect: dropshadow(gaussian, #2a1a1a, 0, 0, 3, 3); }
+.btn-secondary { -fx-background-color: white; -fx-text-fill: -ink; -fx-border-color: -ink; -fx-border-width: 2; -fx-effect: dropshadow(gaussian, #2a1a1a, 0, 0, 3, 3); }
+.btn-yellow    { -fx-background-color: -yellow; -fx-text-fill: -ink; -fx-border-color: -ink; -fx-border-width: 2; -fx-effect: dropshadow(gaussian, #2a1a1a, 0, 0, 3, 3); }
+.btn-dark      { -fx-background-color: -maroon; -fx-text-fill: white; -fx-border-color: -ink; -fx-border-width: 2; -fx-effect: dropshadow(gaussian, #2a1a1a, 0, 0, 3, 3); }
+.btn-primary:hover, .btn-secondary:hover, .btn-yellow:hover, .btn-dark:hover { -fx-translate-y: -1; }
+
+/* Tags */
+.tag-lost  { -fx-background-color: -coral; -fx-text-fill: white; -fx-font-size: 12px; -fx-font-weight: bold; -fx-padding: 2 6 2 6; -fx-border-color: -ink; }
+.tag-found { -fx-background-color: -yellow; -fx-text-fill: -ink; -fx-font-size: 12px; -fx-font-weight: bold; -fx-padding: 2 6 2 6; -fx-border-color: -ink; }
+
+/* Navbar + footer */
+.navbar { -fx-background-color: -maroon; }
+.nav-link { -fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 4 10 4 10; -fx-background-radius: 4; }
+.nav-link:hover { -fx-background-color: rgba(255,255,255,0.15); }
+.nav-link-active, .nav-link-active:hover { -fx-background-color: -cream; -fx-text-fill: -maroon; }
+.footer { -fx-background-color: -maroon-dark; }
+
+/* Scroll pane: no grey frame */
+.page-scroll, .page-scroll > .viewport { -fx-background-color: transparent; -fx-background: -cream; -fx-border-color: transparent; }
+
+/* ===== Landing ===== */
+.brand-small   { -fx-font-family: "Arial Black"; -fx-font-size: 22px; -fx-text-fill: -maroon; }
+.landing-header{ -fx-border-color: transparent transparent -ink transparent; -fx-border-width: 0 0 2 0; }
+.hero-big      { -fx-font-family: "Arial Black"; -fx-font-size: 72px; -fx-text-fill: -maroon; }
+.hero-big-coral{ -fx-font-family: "Arial Black"; -fx-font-size: 72px; -fx-text-fill: -coral; }
+.underline-bar { -fx-background-color: -yellow; }
+.board         { -fx-background-color: #d19a62; -fx-border-color: -maroon; -fx-border-width: 3; -fx-effect: dropshadow(gaussian, #5a1530, 0, 0, 8, 8); }
+.note          { -fx-background-color: white; -fx-border-color: -ink; -fx-border-width: 1; }
+.note-yellow   { -fx-background-color: #fff3b8; -fx-border-color: -ink; -fx-border-width: 1; }
+.maroon-section{ -fx-background-color: -maroon; }
+.yellow-label  { -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: -yellow; }
+.cream-title   { -fx-font-family: "Arial Black"; -fx-font-size: 38px; -fx-text-fill: -cream; }
+.step-card     { -fx-background-color: -paper; -fx-padding: 16; -fx-effect: dropshadow(gaussian, #f0bd40, 0, 0, 4, 4); }
+.step-num      { -fx-background-color: -yellow; -fx-border-color: -ink; -fx-font-size: 12px; -fx-font-weight: bold; -fx-padding: 2 6 2 6; }
+
+/* ===== Cards, stats ===== */
+.status-chip   { -fx-font-size: 12px; -fx-font-weight: bold; -fx-padding: 1 8 1 8; -fx-border-color: #3d7a5a; -fx-border-radius: 10; -fx-background-radius: 10; -fx-background-color: #d9efe2; -fx-text-fill: #1f4d37; }
+.status-claimed{ -fx-background-color: #ffe6a8; -fx-border-color: #a8761c; -fx-text-fill: #6b4a0e; }
+.status-returned{ -fx-background-color: #cfd8ff; -fx-border-color: #3a4a9a; -fx-text-fill: #25316b; }
+.stat-strip    { -fx-background-color: -maroon; -fx-padding: 20; }
+.stat-num      { -fx-font-family: "Arial Black"; -fx-font-size: 28px; -fx-text-fill: white; }
+.stat-text     { -fx-font-size: 13px; -fx-text-fill: white; }
+
+/* ===== Chat ===== */
+.conv-list     { -fx-background-color: -paper; -fx-border-color: transparent -ink transparent transparent; -fx-border-width: 0 2 0 0; }
+.conv-item     { -fx-background-color: white; -fx-border-color: -ink; -fx-border-width: 1; -fx-alignment: CENTER_LEFT; -fx-font-size: 13px; -fx-font-weight: normal; }
+.conv-item-active { -fx-background-color: -yellow; }
+.safety-banner { -fx-background-color: #d9efe2; -fx-font-size: 13px; -fx-padding: 6 10 6 10; }
+.chat-header   { -fx-font-weight: bold; -fx-padding: 10 12 6 12; }
+.chat-scroll, .chat-scroll > .viewport { -fx-background-color: -cream; -fx-background: -cream; -fx-border-color: transparent; }
+.bubble-mine   { -fx-background-color: -coral; -fx-text-fill: white; -fx-padding: 6 10 6 10; -fx-border-color: -ink; }
+.bubble-theirs { -fx-background-color: white; -fx-padding: 6 10 6 10; -fx-border-color: -ink; }
+.chip          { -fx-background-color: white; -fx-border-color: -ink; -fx-border-radius: 12; -fx-background-radius: 12; -fx-font-size: 13px; -fx-font-weight: normal; }
+
+/* ===== My reports / profile ===== */
+.toggle-filter { -fx-background-color: white; -fx-border-color: -ink; -fx-border-width: 2; -fx-background-radius: 0; -fx-border-radius: 0; -fx-font-weight: bold; -fx-cursor: hand; }
+.toggle-filter:selected { -fx-background-color: -maroon; -fx-text-fill: white; }
+.empty-box     { -fx-border-color: -ink; -fx-border-width: 2; -fx-border-style: dashed; -fx-font-weight: bold; -fx-background-color: -paper; }
+.avatar        { -fx-background-color: -yellow; -fx-border-color: -ink; -fx-border-width: 2; -fx-font-family: "Arial Black"; -fx-font-size: 44px; -fx-min-width: 84; -fx-min-height: 84; -fx-alignment: CENTER; }
+.btn-danger    { -fx-background-color: #b3243f; -fx-text-fill: white; -fx-border-color: -ink; -fx-border-width: 2; }
+
+.show-btn { -fx-background-color: -yellow; -fx-text-fill: -ink; -fx-border-color: -ink; -fx-border-width: 2; -fx-font-size: 12px; -fx-font-weight: bold; -fx-padding: 6 8 6 8; }
+.photo-name { -fx-font-size: 12px; }
+
+/* ===== Item details ===== */
+.photo-panel { -fx-background-color: white; -fx-border-color: -ink; -fx-border-width: 2; }
+.detail-cell { -fx-spacing: 2; -fx-padding: 0 0 6 0; -fx-border-color: transparent transparent #8a7a60 transparent; -fx-border-style: dashed; -fx-border-width: 0 0 1 0; }
+.detail-key  { -fx-font-size: 12px; -fx-font-weight: bold; }
+.detail-val  { -fx-font-size: 14px; }
+.claim-box   { -fx-background-color: #f6dc8f; -fx-border-color: -ink; -fx-border-style: dashed; -fx-border-width: 1; -fx-padding: 10; -fx-font-size: 13px; -fx-font-weight: bold; }
+
+/* ===== Report form ===== */
+.form-title { -fx-font-family: "Arial Black"; -fx-font-size: 40px; -fx-text-fill: -ink; }
+.text-area { -fx-background-color: white; -fx-background-radius: 0; -fx-border-color: -ink; -fx-border-width: 2; -fx-border-radius: 0; }
+.text-area .content { -fx-background-color: white; }
+.date-picker { -fx-background-color: transparent; }
